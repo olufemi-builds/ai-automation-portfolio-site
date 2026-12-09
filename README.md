@@ -6,7 +6,7 @@ Personal portfolio website for Olufemi Olamoyegun, focused on workflow automatio
 
 ## About
 
-This is a separate website from the [AI Automation Projects repository](https://github.com/olufemi-builds/ai-automation-portfolio) and the [Data Analytics and Data Engineering portfolio](https://olufemiolamoyegun.github.io).
+This is a standalone professional website dedicated exclusively to AI automation, workflow engineering, AI-assisted business processes and application integrations.
 
 The site presents seven documented builds covering n8n workflows, AI-assisted content, business application integrations, customer operations prototypes and API development.
 
